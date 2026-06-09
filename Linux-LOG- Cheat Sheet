@@ -1,0 +1,27 @@
+# LINUX LOG CHEAT SHEET
+
+## 5 MUST-KNOW LOG FILES
+/var/log/auth.log    → WHO LOGGED IN (start here!)
+/var/log/syslog      → EVERYTHING ELSE
+/var/log/kern.log    → KERNEL ISSUES
+/var/log/ufw.log     → FIREWALL BLOCKS
+/var/log/audit/audit.log → DETAILED SECURITY
+
+## TOP 5 COMMANDS
+grep "Failed password" /var/log/auth.log    → Find failures
+grep "Accepted" /var/log/auth.log           → Find successes
+lastb                                        → Failed login history
+last                                         → Login history
+who                                          → Who is logged in NOW
+
+## RED FLAGS 🚨
+"Failed password for invalid user" → Attacker enumerating users
+"useradd" or "userdel" → Account persistence
+"sudo" by unexpected user → Privilege escalation
+Cron job from /tmp or /dev/shm → Persistence
+
+## ATTACKER PATTERNS
+50+ failures from 1 IP → BRUTE FORCE
+Root login accepted → POSSIBLE COMPROMISE
+New user created → PERSISTENCE
+Sudo after login → PRIVILEGE ESCALATION

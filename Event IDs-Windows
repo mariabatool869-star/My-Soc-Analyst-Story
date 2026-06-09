@@ -1,0 +1,27 @@
+# WINDOWS EVENT ID CHEAT SHEET
+
+## 5 CRITICAL EVENTS (Know These Cold)
+4624 = Successful login ✅
+4625 = Failed login ❌
+4688 = Process started 📁
+7045 = New service ⚙️
+1102 = Logs cleared 🗑️
+
+## ACCOUNT CHANGES
+4720 = User created
+4724 = Password reset  
+4732 = Added to admin group
+
+## PERSISTENCE
+4698 = Scheduled task
+7045 = New service
+
+## AUTHENTICATION
+4648 = Used another's credentials
+4672 = Admin privileges granted
+
+## SYSMON (If Available)
+1 = Process (full details)
+3 = Network connection
+10 = LSASS access (credential dump)
+22 = DNS query
